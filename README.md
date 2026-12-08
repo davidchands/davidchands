@@ -55,9 +55,8 @@ I'm a passionate software developer specializing in Next.js and React.js, with a
 
 ### 📈 Contribution Graph
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=davidchands&bg_color=00000000&color=f85830&line=f85830&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
+<img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
+<img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
 
 ### 💭 Dev Quote
 
